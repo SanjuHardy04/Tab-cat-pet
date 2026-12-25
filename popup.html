@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tab Pet</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="panel">
+    <header class="top">
+      <h1>Tab Pet</h1>
+      <button id="toggleVis" type="button" class="link-btn">Hide</button>
+    </header>
+    <p class="meta">Local only · No camera · No page reading</p>
+
+    <label class="field">
+      <span>Pet name</span>
+      <input id="nameInput" type="text" maxlength="20" placeholder="Milo" />
+    </label>
+
+    <label class="field">
+      <span>Fur coat</span>
+      <select id="coatSelect">
+        <option value="ginger-tabby">Ginger Tabby</option>
+        <option value="charcoal-smoke">Charcoal Smoke</option>
+        <option value="cream-siamese">Cream Siamese</option>
+        <option value="tuxedo">Tuxedo</option>
+        <option value="russian-blue">Russian Blue</option>
+        <option value="calico">Calico</option>
+      </select>
+    </label>
+
+    <label class="field">
+      <span>Accessory</span>
+      <select id="accessorySelect">
+        <option value="none">None</option>
+        <option value="hat">Bowler Hat</option>
+        <option value="glasses">Glasses</option>
+        <option value="both">Hat &amp; Glasses</option>
+      </select>
+    </label>
+
+    <label class="check">
+      <input id="quietCheck" type="checkbox" />
+      <span>Quiet mode (low animation)</span>
+    </label>
+
+    <label class="check">
+      <input id="remindersCheck" type="checkbox" />
+      <span>Water &amp; eye break reminders</span>
+    </label>
+
+    <div class="actions">
+      <button id="dropBallBtn" type="button" class="secondary">Drop ball</button>
+      <button id="cheerBtn" type="button" class="primary">Cheer task</button>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
